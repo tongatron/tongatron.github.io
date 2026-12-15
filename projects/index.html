@@ -16,6 +16,7 @@
   <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
   <link rel="canonical" href="https://tongatron.org/projects/">
   <link rel="alternate" hreflang="it" href="https://tongatron.org/projects/">
+  <link rel="alternate" hreflang="en" href="https://tongatron.org/en/projects/">
   <link rel="alternate" hreflang="x-default" href="https://tongatron.org/projects/">
 
   <meta property="og:locale" content="it_IT">
@@ -137,7 +138,20 @@
       color: var(--c-accent);
       margin-left: 1px;
     }
+    .language-link {
+      color: var(--c-accent);
+      font: 700 14px/1 monospace;
+      padding: 10px 8px;
+      border: 1px solid currentColor;
+      border-radius: 6px;
+      text-decoration: none;
+    }
+    .language-link:hover, .language-link:focus-visible {
+      background: var(--c-accent);
+      color: #131313;
+    }
     .site-nav {
+      margin-left: auto;
       display: flex;
       align-items: center;
       gap: 4px;
@@ -158,6 +172,7 @@
     .hero {
       padding: 64px 0 72px;
     }
+    .hero__grid > * { min-width: 0; }
     .hero__grid {
       display: grid;
       grid-template-columns: minmax(0, 1.2fr) minmax(260px, 0.55fr);
@@ -467,6 +482,8 @@
       .hero-stat__label { text-align: left; }
       .section { padding: 56px 0; }
       .project-grid { grid-template-columns: 1fr; gap: var(--sp-10); }
+      .game-card__title { overflow-wrap: anywhere; }
+      .game-card__preview { font-size: min(5vw, 2rem); }
       .games-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--sp-6) var(--sp-4); }
       .sec-head__title { font-size: clamp(2.1rem, 12vw, 3rem); }
     }
@@ -497,6 +514,7 @@
           <a class="site-nav__link" href="#iot-new">IoT</a>
           <a class="site-nav__link" href="#games-utilities-new">Games &amp; utilities</a>
         </nav>
+        <a class="language-link" href="/en/projects/" lang="en" hreflang="en" aria-label="English">EN</a>
       </div>
     </div>
   </header>

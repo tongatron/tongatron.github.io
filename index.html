@@ -18,6 +18,7 @@
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
   <link rel="canonical" href="https://tongatron.org/">
   <link rel="alternate" hreflang="it" href="https://tongatron.org/">
+  <link rel="alternate" hreflang="en" href="https://tongatron.org/en/">
   <link rel="alternate" hreflang="x-default" href="https://tongatron.org/">
   <meta property="og:locale" content="it_IT">
   <meta property="og:site_name" content="Tongatron">
@@ -475,7 +476,20 @@
       color: var(--accent, var(--c-accent));
       margin-left: 1px;
     }
+    .language-link {
+      color: var(--c-accent);
+      font: 700 14px/1 monospace;
+      padding: 10px 8px;
+      border: 1px solid currentColor;
+      border-radius: 6px;
+      text-decoration: none;
+    }
+    .language-link:hover, .language-link:focus-visible {
+      background: var(--c-accent);
+      color: #131313;
+    }
     .site-nav {
+      margin-left: auto;
       display: flex;
       align-items: center;
       gap: var(--sp-1);
@@ -497,6 +511,7 @@
        HERO
        ============================================================ */
     .hero { padding: 56px 0 72px; }
+    .hero__grid > * { min-width: 0; }
     .hero__grid {
       display: grid;
       grid-template-columns: 1.02fr 0.98fr;
@@ -1226,7 +1241,9 @@
         gap: 4px;
       }
       .sec-head__title {
-        font-size: clamp(2.1rem, 12vw, 3rem);
+        font-size: clamp(1.6rem, 8vw, 3rem);
+        hyphens: auto;
+        overflow-wrap: anywhere;
         line-height: 0.98;
       }
       .card-grid--4 { grid-template-columns: 1fr; }
@@ -1546,6 +1563,7 @@
           <a class="site-nav__link" href="#network">Network</a>
           <a class="site-nav__link" href="#contacts">Contatti</a>
         </nav>
+        <a class="language-link" href="/en/" lang="en" hreflang="en" aria-label="English">EN</a>
       </div>
     </div>
   </header>

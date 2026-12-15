@@ -1,0 +1,683 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Tongatron</title>
+  <meta name="description" content="Explore Tongatron’s web tools, simulators, interactive experiments and digital prototypes.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="Giovanni Bindi">
+  <meta name="theme-color" content="#000000">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="/img/tongatron-icon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16x16.png">
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+  <link rel="canonical" href="https://tongatron.org/en/projects/">
+  <link rel="alternate" hreflang="it" href="https://tongatron.org/projects/">
+  <link rel="alternate" hreflang="en" href="https://tongatron.org/en/projects/">
+  <link rel="alternate" hreflang="x-default" href="https://tongatron.org/projects/">
+
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:site_name" content="Tongatron">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Projects | Tongatron">
+  <meta property="og:description" content="Explore Tongatron’s web tools, simulators, interactive experiments and digital prototypes.">
+  <meta property="og:url" content="https://tongatron.org/en/projects/">
+  <meta property="og:image" content="https://tongatron.org/img/tongatron-meta.jpg">
+  <meta property="og:image:alt" content="Tongatron projects preview">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Projects | Tongatron">
+  <meta name="twitter:description" content="Explore Tongatron’s web tools, simulators, interactive experiments and digital prototypes.">
+  <meta name="twitter:image" content="https://tongatron.org/img/tongatron-meta.jpg">
+  <script async src="https://tongatron.org/analytics.js"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Cormorant+Garamond:wght@500;600;700&amp;display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --c-bg: #000000;
+      --c-surface-1: #111111;
+      --c-surface-2: #1e1e1e;
+      --c-border: #242424;
+      --c-border-hi: #363636;
+      --c-text-1: #f0f0f0;
+      --c-text-2: #888888;
+      --c-text-3: #4a4a4a;
+      --c-text-soft: #b5b0a4;
+      --c-accent: #f5c400;
+      --c-accent-dk: #d4a900;
+      --c-accent-fg: #0c0c0c;
+      --font-ui: "Manrope", "Segoe UI", sans-serif;
+      --font-display: "Cormorant Garamond", Georgia, serif;
+      --radius: 6px;
+      --max-w: 1100px;
+      --sp-2: 8px;
+      --sp-3: 12px;
+      --sp-4: 16px;
+      --sp-5: 20px;
+      --sp-6: 24px;
+      --sp-8: 32px;
+      --sp-10: 40px;
+      --sp-12: 48px;
+      --sp-16: 64px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body {
+      font-family: var(--font-ui);
+      font-size: 0.9375rem;
+      line-height: 1.6;
+      color: var(--c-text-1);
+      background: var(--c-bg);
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--c-accent); text-decoration: none; }
+    a:focus-visible {
+      outline: 2px solid var(--c-accent);
+      outline-offset: 3px;
+    }
+
+    .wrap {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 var(--sp-6);
+    }
+    .divider {
+      border: none;
+      border-top: 1px solid var(--c-border);
+      margin: 0;
+      opacity: 0.7;
+    }
+    .label {
+      font-size: 0.6875rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--c-text-soft);
+    }
+
+    .site-header {
+      border-bottom: 1px solid var(--c-border);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(12,12,12,0.88);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+    .site-header__inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 56px;
+      gap: var(--sp-4);
+    }
+    .site-badge {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--c-text-1);
+      font-family: Courier, monospace;
+      font-size: 20px;
+      text-decoration: none;
+    }
+    .site-badge .mark-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--c-accent);
+      flex-shrink: 0;
+    }
+    .badge-cursor {
+      color: var(--c-accent);
+      margin-left: 1px;
+    }
+    .language-link {
+      color: var(--c-accent);
+      font: 700 14px/1 monospace;
+      padding: 10px 8px;
+      border: 1px solid currentColor;
+      border-radius: 6px;
+      text-decoration: none;
+    }
+    .language-link:hover, .language-link:focus-visible {
+      background: var(--c-accent);
+      color: #131313;
+    }
+    .site-nav {
+      margin-left: auto;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .site-nav__link {
+      font-size: 0.8125rem;
+      font-weight: 700;
+      color: var(--c-text-2);
+      padding: var(--sp-2) var(--sp-3);
+      border-radius: var(--radius);
+      text-decoration: none;
+    }
+    .site-nav__link:hover {
+      background: var(--c-surface-1);
+      color: var(--c-text-1);
+    }
+
+    .hero {
+      padding: 64px 0 72px;
+    }
+    .hero__grid > * { min-width: 0; }
+    .hero__grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(260px, 0.55fr);
+      gap: var(--sp-16);
+      align-items: end;
+    }
+    .hero__title {
+      font-family: var(--font-display);
+      font-size: clamp(4.2rem, 10vw, 7.2rem);
+      font-weight: 600;
+      letter-spacing: -0.05em;
+      line-height: 0.84;
+      color: var(--c-text-1);
+      margin-top: var(--sp-4);
+    }
+    .hero__body {
+      max-width: 58ch;
+      margin-top: var(--sp-6);
+      color: var(--c-text-2);
+      font-size: 1rem;
+      line-height: 1.85;
+    }
+    .hero__meta {
+      border: 1px solid var(--c-border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      background: #050505;
+      font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+    }
+    .hero__meta-row {
+      display: grid;
+      grid-template-columns: 76px 1fr;
+      gap: var(--sp-4);
+      padding: 13px 16px;
+      border-top: 1px solid #171717;
+    }
+    .hero__meta-row:first-child { border-top: 0; }
+    .hero__meta-key {
+      color: var(--c-accent);
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: lowercase;
+    }
+    .hero__meta-key::before { content: "$ "; }
+    .hero__meta-val {
+      color: var(--c-text-soft);
+      font-size: 0.82rem;
+      line-height: 1.65;
+    }
+    .hero-stats {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1px;
+      overflow: hidden;
+      border: 1px solid var(--c-border-hi);
+      border-radius: var(--radius);
+      background: var(--c-border);
+    }
+    .hero-stat {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: var(--sp-4);
+      padding: 17px 20px;
+      background: #050505;
+      font-family: "SFMono-Regular", Consolas, monospace;
+    }
+    .hero-stat__number {
+      color: var(--c-accent);
+      font-size: clamp(1.8rem, 4vw, 2.6rem);
+      font-weight: 700;
+      line-height: 1;
+      min-width: 2ch;
+    }
+    .hero-stat__label {
+      color: var(--c-text-soft);
+      font-size: 0.78rem;
+      text-align: right;
+    }
+
+    .section {
+      padding: 72px 0;
+    }
+    .sec-head {
+      display: flex;
+      flex-direction: column;
+      gap: var(--sp-3);
+      margin-bottom: var(--sp-10);
+    }
+    .sec-head__title {
+      font-family: var(--font-display);
+      font-size: clamp(2.5rem, 4.5vw, 3.4rem);
+      font-weight: 600;
+      letter-spacing: -0.035em;
+      color: var(--c-text-1);
+      line-height: 0.95;
+    }
+    .sec-head__desc {
+      color: var(--c-text-2);
+      max-width: 58ch;
+      line-height: 1.7;
+    }
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 56px var(--sp-10);
+    }
+    .legacy-section { display: none; }
+    .project-card__media {
+      display: block;
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      border: 1px solid var(--c-border);
+      border-radius: var(--radius);
+      background: var(--c-surface-1);
+    }
+    .project-card__media img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 220ms ease;
+    }
+    .project-card:hover .project-card__media img { transform: scale(1.035); }
+    .project-card__body {
+      display: flex;
+      flex: 1;
+      flex-direction: column;
+      gap: var(--sp-3);
+    }
+    .project-card__body .project-card__link { margin-top: auto; }
+    .project-card__title[data-updated]::after {
+      content: "Updated " attr(data-updated);
+      display: block;
+      margin-top: 6px;
+      color: var(--c-text-2);
+      font-family: "SFMono-Regular", Consolas, monospace;
+      font-size: 0.625rem;
+      font-weight: 500;
+      letter-spacing: 0.03em;
+      line-height: 1.2;
+      text-transform: uppercase;
+    }
+    .project-card__stat {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--c-accent);
+      font-family: "SFMono-Regular", Consolas, monospace;
+      font-size: 0.6875rem;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      line-height: 1.2;
+      text-transform: uppercase;
+    }
+    .project-card__stat::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: currentColor;
+      flex: none;
+    }
+    .project-card__status {
+      display: inline-block;
+      width: fit-content;
+      padding: 3px 7px;
+      border: 1px solid #2d8b57;
+      border-radius: 999px;
+      color: #66d391;
+      background: rgba(45, 139, 87, 0.12);
+      font-family: "SFMono-Regular", Consolas, monospace;
+      font-size: 0.625rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      line-height: 1.1;
+      text-transform: uppercase;
+    }
+    .project-card__link {
+      display: inline-block;
+      width: fit-content;
+      font-family: inherit;
+      padding: 6px 12px;
+      border: 1px solid var(--c-accent);
+      border-radius: var(--radius);
+      color: var(--c-accent-fg) !important;
+      background: var(--c-accent);
+      font-size: 0.6875rem;
+      font-weight: 700;
+      line-height: 1;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      text-decoration: none;
+      transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease, transform 0.18s ease;
+    }
+    .project-card__link:hover,
+    .project-card__link:focus-visible,
+    .project-card__link:visited {
+      color: var(--c-accent-fg) !important;
+    }
+    .project-card__link:hover,
+    .project-card__link:focus-visible {
+      border-color: var(--c-accent-dk);
+      background: var(--c-accent-dk);
+      transform: translateY(-1px);
+    }
+    .games-grid {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: var(--sp-8) var(--sp-5);
+    }
+    .game-card {
+      display: flex;
+      min-width: 0;
+      flex-direction: column;
+      gap: var(--sp-3);
+    }
+    .game-card__preview {
+      display: grid;
+      aspect-ratio: 1;
+      place-items: center;
+      overflow: hidden;
+      border: 1px solid var(--c-border);
+      border-radius: var(--radius);
+      background: linear-gradient(145deg, #171717, #050505);
+      color: var(--c-accent);
+      font-family: var(--font-display);
+      font-size: 2rem;
+      font-weight: 600;
+    }
+    .game-card__preview img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .game-card__title {
+      color: var(--c-text-1);
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      line-height: 1;
+    }
+    .game-card__title a { color: inherit; text-decoration: none; }
+    .game-card__link {
+      color: var(--c-text-soft);
+      font-size: 0.6875rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .game-card__link:hover { color: var(--c-accent); }
+    .project-card {
+      display: flex;
+      flex-direction: column;
+      gap: var(--sp-3);
+      min-width: 0;
+    }
+    .project-card__kicker {
+      color: var(--c-text-3);
+      font-size: 0.6875rem;
+      font-weight: 700;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+    }
+    .project-card__title {
+      font-family: var(--font-display);
+      font-size: 2rem;
+      font-weight: 600;
+      line-height: 0.95;
+      color: var(--c-accent);
+    }
+    .project-card__title a {
+      color: inherit;
+      text-decoration: none;
+    }
+    .project-card__desc {
+      color: var(--c-text-2);
+      font-size: 0.92rem;
+      line-height: 1.8;
+      flex: 1;
+    }
+    .site-footer {
+      border-top: 1px solid var(--c-border);
+      padding: var(--sp-6) 0;
+    }
+    .site-footer__copy {
+      font-size: 0.8125rem;
+      color: var(--c-text-3);
+    }
+    .site-footer__copy a {
+      color: var(--c-text-3);
+      text-decoration: none;
+    }
+
+    @media (max-width: 1023px) {
+      .hero__grid { grid-template-columns: 1fr; gap: var(--sp-8); }
+      .project-grid { grid-template-columns: 1fr 1fr; }
+      .games-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+      .site-nav { display: none; }
+    }
+    @media (max-width: 767px) {
+      :root { --sp-6: 20px; }
+      .hero { padding: var(--sp-8) 0 var(--sp-10); }
+      .hero__title { font-size: clamp(3.4rem, 19vw, 5rem); }
+      .hero__meta-row { grid-template-columns: 1fr; gap: 4px; }
+      .hero-stat { align-items: flex-start; flex-direction: column; gap: 6px; }
+      .hero-stat__label { text-align: left; }
+      .section { padding: 56px 0; }
+      .project-grid { grid-template-columns: 1fr; gap: var(--sp-10); }
+      .game-card__title { overflow-wrap: anywhere; }
+      .game-card__preview { font-size: min(5vw, 2rem); }
+      .games-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--sp-6) var(--sp-4); }
+      .sec-head__title { font-size: clamp(2.1rem, 12vw, 3rem); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+      }
+    }
+  </style>
+  <script defer src="https://analytics.tongatron.org/script.js" data-website-id="075708c0-94bb-46b0-8038-06f1a0a85fbd"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <div class="site-header__inner">
+        <a class="site-badge" href="/en/" aria-label="Tongatron homepage">
+          <span class="mark-dot" aria-hidden="true"></span>
+          <span>tongatron.org<span class="badge-cursor">_</span></span>
+        </a>
+
+        <nav class="site-nav" aria-label="Main navigation">
+          <a class="site-nav__link" href="/en/">Home</a>
+          <a class="site-nav__link" href="#music">Music</a>
+          <a class="site-nav__link" href="#web-apps">Web apps</a>
+          <a class="site-nav__link" href="#iot-new">IoT</a>
+          <a class="site-nav__link" href="#games-utilities-new">Games &amp; utilities</a>
+        </nav>
+        <a class="language-link" href="/projects/" lang="it" hreflang="it" aria-label="Italiano">IT</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero__grid">
+          <div>
+            <span class="label">Project archive</span>
+            <h1 class="hero__title">Projects</h1>
+            <p class="hero__body">
+              Explore web tools, simulators, experimental interfaces and prototypes I’ve published on Tongatron. Each link opens a working project or its overview page.
+            </p>
+          </div>
+
+          <div class="hero-stats" aria-label="Project summary">
+            <div class="hero-stat"><span class="hero-stat__number" data-count="33">0</span><span class="hero-stat__label">projects</span></div>
+            <div class="hero-stat"><span class="hero-stat__number" data-count="12">0</span><span class="hero-stat__label">self-hosted projects</span></div>
+            <div class="hero-stat"><span class="hero-stat__number" data-count="3">0</span><span class="hero-stat__label">projects in progress</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider">
+
+    <section id="music" class="section" aria-labelledby="music-title">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="label">Portfolio / sound</span>
+          <h2 class="sec-head__title" id="music-title">Music</h2>
+          <p class="sec-head__desc">Musical instruments, patch editors and sound generators you can play in your browser.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card"><a class="project-card__media" href="https://zoom.tongatron.org/landing/"><img src="/img/projects/zoom-multistomp.jpg" alt="ZOOM MultiStomp Patch Studio"></a><div class="project-card__body"><span class="project-card__kicker">Sound tool</span><h3 class="project-card__title" data-updated="28 October 2026"><a href="https://zoom.tongatron.org/landing/">ZOOM MultiStomp Patch Studio</a></h3><p class="project-card__stat">Over 100 active users</p><span class="project-card__status">In progress</span><p class="project-card__desc">Browse effects, build patches, monitor DSP usage in real time and export patches for ZOOM pedals.</p><a class="project-card__link" href="https://zoom.tongatron.org/landing/">Open ↗</a></div></article>
+          <article class="project-card"><a class="project-card__media" href="https://patternmachine.tongatron.org/"><img src="/img/projects/pattern-machine.jpg" alt="Pattern Machine"></a><div class="project-card__body"><span class="project-card__kicker">Groovebox</span><h3 class="project-card__title" data-updated="12 October 2026"><a href="https://patternmachine.tongatron.org/">Pattern Machine</a></h3><p class="project-card__stat">Over 100 active users</p><span class="project-card__status">In progress</span><p class="project-card__desc">A step sequencer and drum machine with pattern and song modes and MIDI, WAV and MP3 export.</p><a class="project-card__link" href="https://patternmachine.tongatron.org/">Open ↗</a></div></article>
+          <article class="project-card"><a class="project-card__media" href="https://samplermobile.tongatron.org/"><img src="/img/projects/sampler-mobile.jpg" alt="Sampler Mobile"></a><div class="project-card__body"><span class="project-card__kicker">Sampler</span><h3 class="project-card__title" data-updated="09 November 2026"><a href="https://samplermobile.tongatron.org/">Sampler Mobile</a></h3><span class="project-card__status">In progress</span><p class="project-card__desc">Record, edit and play your own sounds live in the browser.</p><a class="project-card__link" href="https://samplermobile.tongatron.org/">Open ↗</a></div></article>
+          <article class="project-card"><a class="project-card__media" href="https://metronome.tongatron.org/"><img src="/img/projects/metronome.jpg" alt="Metronome"></a><div class="project-card__body"><span class="project-card__kicker">Practice tool</span><h3 class="project-card__title" data-updated="09 November 2026"><a href="https://metronome.tongatron.org/">Metronome</a></h3><p class="project-card__desc">An installable metronome with tap tempo, time signatures, subdivisions, sound options and stage mode.</p><a class="project-card__link" href="https://metronome.tongatron.org/">Open ↗</a></div></article>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider">
+
+    <section id="web-apps" class="section" aria-labelledby="web-apps-title">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="label">Portfolio / web</span>
+          <h2 class="sec-head__title" id="web-apps-title">Web apps and experiments</h2>
+          <p class="sec-head__desc">Public tools, personal utilities and interactive experiments that run in your browser.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card"><a class="project-card__media" href="https://annuncicpi.tongatron.org/"><img src="/img/projects/annunci-cpi.jpg" alt="Annunci Lavoro Piemonte"></a><div class="project-card__body"><span class="project-card__kicker">Public sector</span><h3 class="project-card__title"><a href="https://annuncicpi.tongatron.org/">Annunci Lavoro Piemonte</a></h3><p class="project-card__desc">Browse Turin employment center vacancies and get alerts on Telegram.</p><a class="project-card__link" href="https://annuncicpi.tongatron.org/">Open ↗</a></div></article>
+          <article class="project-card"><a class="project-card__media" href="https://excel-lizeme.tongatron.org/"><img src="/img/projects/excel-lizeme.jpg" alt="Excel-LizeMe"></a><div class="project-card__body"><span class="project-card__kicker">Utility</span><h3 class="project-card__title"><a href="https://excel-lizeme.tongatron.org/">Excel-LizeMe</a></h3><p class="project-card__desc">Turn a photo into an Excel spreadsheet of colored cells in your browser.</p><a class="project-card__link" href="https://excel-lizeme.tongatron.org/">Open ↗</a></div></article>
+          <article class="project-card"><a class="project-card__media" href="https://eclisse-12-08-2026.tongatron.org/"><img src="https://eclisse-12-08-2026.tongatron.org/eclisse-20260808.png" alt="Punto Eclissi"></a><div class="project-card__body"><span class="project-card__kicker">Astronomy</span><h3 class="project-card__title"><a href="https://eclisse-12-08-2026.tongatron.org/">Punto Eclissi</a></h3><p class="project-card__desc">Explore where the solar eclipse of 12 August 2026 was visible in Italy.</p><a class="project-card__link" href="https://eclisse-12-08-2026.tongatron.org/">Open ↗</a></div></article>
+          <article class="project-card"><a class="project-card__media" href="https://optical-transfer.tongatron.org/"><img src="/img/projects/optical-transfer.jpg" alt="Optical Transfer"></a><div class="project-card__body"><span class="project-card__kicker">Signal</span><h3 class="project-card__title"><a href="https://optical-transfer.tongatron.org/">Optical Transfer</a></h3><p class="project-card__desc">Transfer files from a screen to a camera using animated QR codes.</p><a class="project-card__link" href="https://optical-transfer.tongatron.org/">Open ↗</a></div></article>
+          <article class="project-card"><a class="project-card__media" href="https://copyandpaste.tongatron.org/"><span class="game-card__preview">COPY</span></a><div class="project-card__body"><span class="project-card__kicker">Privacy tool</span><h3 class="project-card__title"><a href="https://copyandpaste.tongatron.org/">Copy and Paste</a></h3><p class="project-card__desc">A temporary, end-to-end encrypted clipboard for sharing text across devices.</p><a class="project-card__link" href="https://copyandpaste.tongatron.org/">Open ↗</a></div></article>
+          <article class="project-card"><a class="project-card__media" href="https://chat.tongatron.org/"><img src="/img/projects/raspi-chat.jpg" alt="Raspi Chat"></a><div class="project-card__body"><span class="project-card__kicker">Self-hosted</span><h3 class="project-card__title"><a href="https://chat.tongatron.org/">Raspi Chat</a></h3><p class="project-card__desc">Self-hosted group chat with private rooms and web notifications.</p><a class="project-card__link" href="https://chat.tongatron.org/">Open ↗</a></div></article>
+          <article class="project-card"><a class="project-card__media" href="https://tongatron.org/astri/"><img src="/img/projects/astri.jpg" alt="Astri"></a><div class="project-card__body"><span class="project-card__kicker">Astronomy</span><h3 class="project-card__title"><a href="https://tongatron.org/astri/">Astri</a></h3><p class="project-card__desc">Explore the night sky in 3D with real-time calculations for your location.</p><a class="project-card__link" href="https://tongatron.org/astri/">Open ↗</a></div></article>
+          <article class="project-card"><a class="project-card__media" href="https://tongatron.org/projects/ryanair-search/"><img src="/img/projects/ryanair-search.jpg" alt="Ryanair Search"></a><div class="project-card__body"><span class="project-card__kicker">Travel</span><h3 class="project-card__title"><a href="https://tongatron.org/projects/ryanair-search/">Ryanair Search</a></h3><p class="project-card__desc">Find round-trip flights by budget, trip length, departure airport and destination.</p><a class="project-card__link" href="https://tongatron.org/projects/ryanair-search/">Open ↗</a></div></article>
+          <article class="project-card"><a class="project-card__media" href="https://tongatron.org/head-tracking/"><img src="/img/projects/head-tracking.jpg" alt="Head Tracking"></a><div class="project-card__body"><span class="project-card__kicker">Vision</span><h3 class="project-card__title"><a href="https://tongatron.org/head-tracking/">Head Tracking</a></h3><p class="project-card__desc">Control a browser interface by moving your head.</p><a class="project-card__link" href="https://tongatron.org/head-tracking/">Open ↗</a></div></article>
+          <article class="project-card"><a class="project-card__media" href="https://tongatron.org/objects3D/"><img src="https://tongatron.org/objects3D/og-image.jpg" alt="Objects3D"></a><div class="project-card__body"><span class="project-card__kicker">Experiment</span><h3 class="project-card__title"><a href="https://tongatron.org/objects3D/">Objects3D</a></h3><p class="project-card__desc">Explore a windy 3D landscape with little creatures and a lawn mower you can drive.</p><a class="project-card__link" href="https://tongatron.org/objects3D/">Open ↗</a></div></article>
+          <article class="project-card"><a class="project-card__media" href="https://tongatron.org/RAL-lordo-netto/"><img src="/img/projects/ral-lordo-netto.jpg" alt="RAL lordo netto"></a><div class="project-card__body"><span class="project-card__kicker">Utility</span><h3 class="project-card__title"><a href="https://tongatron.org/RAL-lordo-netto/">RAL lordo/netto</a></h3><p class="project-card__desc">Estimate annual, monthly and hourly take-home pay from your gross annual salary in Italy.</p><a class="project-card__link" href="https://tongatron.org/RAL-lordo-netto/">Open ↗</a></div></article>
+          <article class="project-card"><a class="project-card__media" href="https://meteo.tongatron.org/"><img src="https://meteo.tongatron.org/img/og.png" alt="Meteo Piemonte"></a><div class="project-card__body"><span class="project-card__kicker">Weather</span><h3 class="project-card__title"><a href="https://meteo.tongatron.org/">Meteo Piemonte</a></h3><p class="project-card__desc">Explore Piedmont’s weather with city search, map layers and time-lapse radar.</p><a class="project-card__link" href="https://meteo.tongatron.org/">Open ↗</a></div></article>
+          <article class="project-card"><a class="project-card__media" href="https://deviceinspector.tongatron.org/"><img src="/img/projects/device-inspector.jpg" alt="Device Inspector"></a><div class="project-card__body"><span class="project-card__kicker">Security</span><h3 class="project-card__title"><a href="https://deviceinspector.tongatron.org/">Device Inspector</a></h3><p class="project-card__desc">See what your browser reveals with local analysis and a Cookie and Privacy Lab.</p><a class="project-card__link" href="https://deviceinspector.tongatron.org/">Open ↗</a></div></article>
+          <article class="project-card"><a class="project-card__media" href="https://tongatron.org/gmail-stats/"><img src="/img/projects/gmail-stats.jpg" alt="Gmail Stats"></a><div class="project-card__body"><span class="project-card__kicker">Email</span><h3 class="project-card__title"><a href="https://tongatron.org/gmail-stats/">Gmail Stats</a></h3><p class="project-card__desc">A local dashboard for analyzing email volume, frequency and patterns.</p><a class="project-card__link" href="https://tongatron.org/gmail-stats/">Open ↗</a></div></article>
+          <article class="project-card"><a class="project-card__media" href="https://tongatron.org/birth-lottery/"><img src="https://tongatron.org/birth-lottery/og-image.jpg" alt="Birth-Lottery"></a><div class="project-card__body"><span class="project-card__kicker">Experiment</span><h3 class="project-card__title"><a href="https://tongatron.org/birth-lottery/">Birth-Lottery</a></h3><p class="project-card__desc">Explore how where and how you’re born can shape your life.</p><a class="project-card__link" href="https://tongatron.org/birth-lottery/">Open ↗</a></div></article>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider">
+
+    <section id="iot-new" class="section" aria-labelledby="iot-new-title">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="label">Hardware / fablab</span>
+          <h2 class="sec-head__title" id="iot-new-title">IoT and digital fabrication</h2>
+          <p class="sec-head__desc">Physical prototypes, installations and objects built with Arduino, Raspberry Pi and digital fabrication tools.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card"><a class="project-card__media" href="/projects/robottino/robottino-site/"><img src="/img/robottino.jpg" alt="Robottino"></a><div class="project-card__body"><span class="project-card__kicker">Robotics</span><h3 class="project-card__title"><a href="/projects/robottino/robottino-site/">Robottino</a></h3><p class="project-card__desc">An open-source Arduino robot for STEM education with sensors, a display and a rotating head.</p><a class="project-card__link" href="/projects/robottino/robottino-site/">Open ↗</a></div></article>
+          <article class="project-card"><a class="project-card__media" href="/projects/selfomatic/"><img src="/img/contact.jpg" alt="Selfomatic"></a><div class="project-card__body"><span class="project-card__kicker">Camera</span><h3 class="project-card__title"><a href="/projects/selfomatic/">Selfomatic</a></h3><p class="project-card__desc">An event camera that takes and publishes photos automatically in real time.</p><a class="project-card__link" href="/projects/selfomatic/">Open ↗</a></div></article>
+          <article class="project-card"><a class="project-card__media" href="/projects/IKEA-hack/"><img src="/projects/IKEA-hack/ikea.jpg" alt="IKEA Hack Nordli"></a><div class="project-card__body"><span class="project-card__kicker">Furniture</span><h3 class="project-card__title"><a href="/projects/IKEA-hack/">IKEA Hack Nordli</a></h3><p class="project-card__desc">A custom dresser with a laser-cut pull-out table.</p><a class="project-card__link" href="/projects/IKEA-hack/">Open ↗</a></div></article>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider">
+
+    <section id="games-utilities-new" class="section" aria-labelledby="games-utilities-new-title">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="label">Collection / browser</span>
+          <h2 class="sec-head__title" id="games-utilities-new-title">Games and utilities</h2>
+          <p class="sec-head__desc">Browse the previews and open a mini-app, game or experiment with a single click.</p>
+        </div>
+        <div class="games-grid">
+          <article class="game-card"><a class="game-card__preview" href="https://tongatron.org/games-utilities/anonymous-pics/">AP</a><h3 class="game-card__title"><a href="https://tongatron.org/games-utilities/anonymous-pics/">Anonymous Pics</a></h3><a class="game-card__link" href="https://tongatron.org/games-utilities/anonymous-pics/">Open ↗</a></article>
+          <article class="game-card"><a class="game-card__preview" href="https://tongatron.org/games-utilities/anagrammatron/">Aa</a><h3 class="game-card__title"><a href="https://tongatron.org/games-utilities/anagrammatron/">Anagrammatron</a></h3><a class="game-card__link" href="https://tongatron.org/games-utilities/anagrammatron/">Open ↗</a></article>
+          <article class="game-card"><a class="game-card__preview" href="https://tongatron.org/games-utilities/dado/"><img src="/img/games/dado.svg" alt=""></a><h3 class="game-card__title"><a href="https://tongatron.org/games-utilities/dado/">Dice</a></h3><a class="game-card__link" href="https://tongatron.org/games-utilities/dado/">Open ↗</a></article>
+          <article class="game-card"><a class="game-card__preview" href="https://tongatron.org/games-utilities/forza4/"><img src="/img/games/forza4.svg" alt=""></a><h3 class="game-card__title"><a href="https://tongatron.org/games-utilities/forza4/">Connect Four</a></h3><a class="game-card__link" href="https://tongatron.org/games-utilities/forza4/">Open ↗</a></article>
+          <article class="game-card"><a class="game-card__preview" href="https://tongatron.org/games-utilities/memory/"><img src="/img/games/memory.png" alt=""></a><h3 class="game-card__title"><a href="https://tongatron.org/games-utilities/memory/">Memory</a></h3><a class="game-card__link" href="https://tongatron.org/games-utilities/memory/">Open ↗</a></article>
+          <article class="game-card"><a class="game-card__preview" href="https://tongatron.org/games-utilities/morse/">M</a><h3 class="game-card__title"><a href="https://tongatron.org/games-utilities/morse/">Morse simulator</a></h3><a class="game-card__link" href="https://tongatron.org/games-utilities/morse/">Open ↗</a></article>
+          <article class="game-card"><a class="game-card__preview" href="https://tongatron.org/games-utilities/multi-simulator/">MULTI</a><h3 class="game-card__title"><a href="https://tongatron.org/games-utilities/multi-simulator/">Multi Web Simulator</a></h3><a class="game-card__link" href="https://tongatron.org/games-utilities/multi-simulator/">Open ↗</a></article>
+          <article class="game-card"><a class="game-card__preview" href="https://tongatron.org/games-utilities/qrscanner/">QR</a><h3 class="game-card__title"><a href="https://tongatron.org/games-utilities/qrscanner/">QR Scanner Mobile</a></h3><a class="game-card__link" href="https://tongatron.org/games-utilities/qrscanner/">Open ↗</a></article>
+          <article class="game-card"><a class="game-card__preview" href="https://tongatron.org/games-utilities/roulette/"><img src="/img/games/roulette.svg" alt=""></a><h3 class="game-card__title"><a href="https://tongatron.org/games-utilities/roulette/">Roulette</a></h3><a class="game-card__link" href="https://tongatron.org/games-utilities/roulette/">Open ↗</a></article>
+          <article class="game-card"><a class="game-card__preview" href="https://tongatron.org/games-utilities/rumorebianco/">∿</a><h3 class="game-card__title"><a href="https://tongatron.org/games-utilities/rumorebianco/">White noise</a></h3><a class="game-card__link" href="https://tongatron.org/games-utilities/rumorebianco/">Open ↗</a></article>
+          <article class="game-card"><a class="game-card__preview" href="https://tongatron.org/games-utilities/simon/"><img src="/img/games/simon.svg" alt=""></a><h3 class="game-card__title"><a href="https://tongatron.org/games-utilities/simon/">Simon Simulator</a></h3><a class="game-card__link" href="https://tongatron.org/games-utilities/simon/">Open ↗</a></article>
+        </div>
+      </div>
+    </section>
+
+
+
+    </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="site-footer__copy">&copy; <a href="/pulsanti/" target="_blank" rel="noopener">2026</a> Tongatron</p>
+    </div>
+  </footer>
+  <script>
+    (() => {
+      const dates = {
+        'ZOOM MultiStomp Patch Studio': '28 October 2026',
+        'Pattern Machine': '12 October 2026',
+        'Metronome': '09 November 2026',
+        'Sampler Mobile': '09 November 2026',
+        'Annunci Lavoro Piemonte': '19 September 2026',
+        'Excel-LizeMe': '09 September 2026',
+        'Punto Eclissi': '08 August 2026',
+        'Optical Transfer': '07 August 2026',
+        'Copy and Paste': '07 August 2026',
+        'Raspi Chat': '02 August 2026',
+        'Astri': '27 July 2026',
+        'Ryanair Search': '22 May 2026',
+        'Head Tracking': '13 July 2026',
+        'Objects3D': '14 July 2026',
+        'RAL lordo/netto': '17 July 2026',
+        'Gmail Stats': '13 July 2026',
+        'Birth-Lottery': '13 July 2026'
+      };
+
+      document.querySelectorAll('.project-card__title').forEach((title) => {
+        const name = title.textContent.trim();
+        if (dates[name]) title.dataset.updated = dates[name];
+      });
+
+      document.querySelectorAll('[data-count]').forEach((counter) => {
+        const target = Number(counter.dataset.count);
+        const duration = 850;
+        const start = performance.now();
+        const step = (now) => {
+          const progress = Math.min((now - start) / duration, 1);
+          const eased = 1 - Math.pow(1 - progress, 3);
+          counter.textContent = String(Math.round(target * eased));
+          if (progress < 1) requestAnimationFrame(step);
+        };
+        requestAnimationFrame(step);
+      });
+    })();
+  </script>
+</body>
+</html>
