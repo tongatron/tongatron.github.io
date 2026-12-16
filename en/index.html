@@ -2537,5 +2537,16 @@
       }
     })();
   </script>
+
+  <!-- Christmas popup (test). The BMC script uses document.write: it must stay inline here. -->
+  <link rel="stylesheet" href="/xmas-popup.css">
+  <aside class="xmas-pop" id="xmas-pop" lang="en" role="dialog" aria-labelledby="xmas-pop-title" hidden>
+    <button type="button" class="xmas-pop__close" aria-label="Close">&times;</button>
+    <h2 class="xmas-pop__title" id="xmas-pop-title">Christmas is coming 🎄</h2>
+    <p class="xmas-pop__text">If you'd like to give me a little gift towards maintaining and hosting this site:</p>
+    <script type="text/javascript" src="https://cdnjs.buymeacoffee.com/1.0.0/button.prod.min.js" data-name="bmc-button" data-slug="tongatron" data-color="#FFDD00" data-emoji="☕"  data-font="Cookie" data-text="Buy me a coffee" data-outline-color="#000000" data-font-color="#000000" data-coffee-color="#ffffff" ></script>
+    <a class="xmas-pop__fallback" href="https://buymeacoffee.com/tongatron" target="_blank" rel="noopener">Buy me a coffee ☕</a>
+  </aside>
+  <script src="/xmas-popup.js"></script>
 </body>
 </html>
