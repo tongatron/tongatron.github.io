@@ -32,7 +32,7 @@ Dietro la porta:
 |---|---|---|
 | Astri — esplorazione del cielo notturno in 3D | https://tongatron.org/astri/ | [`astri`](https://github.com/tongatron/astri) |
 | Il Ministero delle Eccezioni — romanzo satirico | https://tongatron.org/ministero-delle-eccezioni/ | [`ministero-delle-eccezioni`](https://github.com/tongatron/ministero-delle-eccezioni) |
-| Ryanair Search — ricerca voli A/R con filtri | https://tongatron.org/projects/ryanair-search/ | locale |
+| Ryanair Search — ricerca voli A/R con filtri | https://tongatron.org/ryanair-search/ | locale |
 | Head Tracking — interazioni con movimento testa | https://tongatron.org/head-tracking/ | [`head-tracking`](https://github.com/tongatron/head-tracking) |
 | Gmail Stats — dashboard email | https://tongatron.org/gmail-stats/ | [`gmail-stats`](https://github.com/tongatron/gmail-stats) |
 | PA Ninja — toolkit Pubblica Amministrazione | https://tongatron.org/pa-ninja/landing/ | [`pa-ninja`](https://github.com/tongatron/pa-ninja) |

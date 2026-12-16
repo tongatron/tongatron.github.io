@@ -27,7 +27,7 @@ Documento di lavoro. Correggere soprattutto le colonne `mostrare`, `sezione`, `p
 |---|---|---|---|---|---|---|---|
 | Punto Eclissi | https://eclisse-12-08-2026.tongatron.org/ | App e siti | Dati, territorio e società | ? | B | stagionale | Utile come progetto evento; valutare se tenerlo dopo l'evento. |
 | Astri | https://tongatron.org/astri/ | App e siti | Dati, territorio e società | ? | A | attivo | Progetto forte e distintivo; buona candidata per l'evidenza. |
-| Ryanair Search | https://tongatron.org/projects/ryanair-search/ | App e siti | Web app e strumenti | ? | B | attivo | Utility concreta; pagina locale nel repository. |
+| Ryanair Search | https://tongatron.org/ryanair-search/ | App e siti | Web app e strumenti | ? | B | attivo | Utility concreta; pagina locale nel repository. |
 | Head Tracking | https://tongatron.org/head-tracking/ | App e siti | Esperimenti interattivi | ? | B | sperimentale | Mostra uso di webcam/browser API. |
 | Gmail Stats | https://tongatron.org/gmail-stats/ | App e siti | Dati, territorio e società | ? | B | prototipo | Analisi locale; chiarire privacy e requisiti. |
 | PA Ninja | https://tongatron.org/pa-ninja/landing/ | App e siti | Dati, territorio e società | ? | B | attivo/prototipo | Forte tema professionale; non è attualmente nella pagina `/projects/`. |
