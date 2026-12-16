@@ -1,11 +1,13 @@
 // Christmas "Buy me a coffee" popup, shared by tongatron.org and its subdomains
 // (ZOOM MultiStomp Studio and PatternMachine load this same file):
 //   <script src="https://tongatron.org/xmas-popup.js?v=2" defer></script>
+// A site can use its own text with data-message="..." on the script tag.
 // Shown until 25 December 2026 23:00, at most once a day per visitor across all the sites.
 // To try it on localhost: localStorage.setItem('xmas-preview', '1')
 (() => {
   const ENDS = Date.parse('2026-12-25T23:00:00+01:00'); // Italian time
   const COOKIE = 'xmas_pop';
+  const message = document.currentScript?.dataset.message; // only readable while the script runs
 
   const host = location.hostname;
   const ours = host === 'tongatron.org' || host.endsWith('.tongatron.org');
@@ -63,6 +65,7 @@
         <p>If you'd like to give me a little gift towards maintaining and hosting this site:</p>
         <a href="https://buymeacoffee.com/tongatron" target="_blank" rel="noopener"><img src="${image}" alt="Buy me a coffee ☕"></a>
       </aside>`;
+    if (message) root.querySelector('p').textContent = message;
 
     const onKey = event => {
       if (event.key === 'Escape' && !document.querySelector('dialog[open]')) close();
